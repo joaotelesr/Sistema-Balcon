@@ -1,0 +1,34 @@
+/* layout.css - Estrutura: menu lateral, topo e área de conteúdo */
+.app { display: flex; min-height: 100vh; }
+
+.sidebar { width: 250px; flex-shrink: 0; background: var(--cor-superficie); border-right: 1px solid var(--cor-borda); display: flex; flex-direction: column; position: sticky; top: 0; height: 100vh; }
+.sidebar-logo { padding: 26px 22px 20px; display: flex; flex-direction: column; }
+.sidebar-logo-nome { font-size: 1.4rem; font-weight: 700; letter-spacing: .02em; color: var(--cor-primaria-escura); }
+.sidebar-logo-sub { font-size: .78rem; color: var(--cor-suave); }
+.sidebar-menu { padding: 8px 12px; display: flex; flex-direction: column; gap: 2px; flex: 1; overflow-y: auto; }
+.sidebar-link { display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 10px; color: var(--cor-texto); text-decoration: none; font-size: .94rem; }
+.sidebar-link:hover { background: #f5efe8; }
+.sidebar-link.ativo { background: #f1e6da; color: var(--cor-primaria-escura); font-weight: 600; }
+.sidebar-rodape { padding: 16px 22px; border-top: 1px solid var(--cor-borda); }
+.selo-demo { font-size: .75rem; color: var(--cor-suave); }
+
+.conteudo-area { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.topo { display: flex; align-items: center; gap: 14px; padding: 18px 32px; border-bottom: 1px solid var(--cor-borda); background: var(--cor-superficie); }
+.topo-titulo { font-size: 1.25rem; flex: 1; }
+.topo-data { font-size: .85rem; color: var(--cor-suave); }
+.topo-menu { display: none; background: none; border: 0; padding: 4px; cursor: pointer; color: inherit; }
+.form-sair { margin: 0; }
+.botao-sair { display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border: 1px solid var(--cor-borda); border-radius: 99px; background: var(--cor-superficie); color: var(--cor-texto); font: inherit; font-size: .82rem; cursor: pointer; white-space: nowrap; }
+.botao-sair:hover { border-color: var(--cor-erro); color: var(--cor-erro); }
+.conteudo { padding: 28px 32px 48px; display: flex; flex-direction: column; gap: 20px; }
+
+@media (max-width: 900px) {
+    .sidebar { position: fixed; z-index: 50; left: 0; top: 0; transform: translateX(-100%); transition: transform .2s; box-shadow: 0 0 30px rgba(0,0,0,.15); }
+    .sidebar.aberta { transform: none; }
+    .topo { padding: 14px 16px; }
+    .topo-menu { display: inline-flex; }
+    .topo-data { display: none; }
+    .botao-sair-texto { display: none; }
+    .botao-sair { padding: 7px 9px; }
+    .conteudo { padding: 18px 14px 40px; }
+}
