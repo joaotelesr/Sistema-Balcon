@@ -267,25 +267,29 @@ function erro(array $erros, string $campo): string
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Painel do dono · Balcon</title>
+<script>
+    // Usa o mesmo tema escolhido no Balcon (fica salvo no navegador)
+    try { if (localStorage.getItem('balcon-tema') === 'escuro') { document.documentElement.setAttribute('data-tema', 'escuro'); } } catch (e) { }
+</script>
 <style>
-    :root { --fundo:#f5f3f0; --cartao:#fff; --texto:#2b2622; --suave:#6f6760; --borda:#e3ddd6; --cor:#8a4b2e; --verde:#2e7d4f; --amarelo:#a86b00; --vermelho:#b3261e; }
+    :root { --fundo:#f3f4f6; --cartao:#fff; --texto:#1f2937; --suave:#6b7280; --borda:#dcdfe4; --cor:#2563eb; --verde:#2e7d4f; --amarelo:#a86b00; --vermelho:#b3261e; }
     * { box-sizing: border-box; }
     body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--fundo); color:var(--texto); }
-    header { background:var(--cartao); border-bottom:1px solid var(--borda); padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    header { background:#1f2937; color:#fff; border-bottom:1px solid #2b3544; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
     header strong { font-size:18px; }
     main { max-width:1000px; margin:24px auto; padding:0 16px; }
-    .cartao { background:var(--cartao); border:1px solid var(--borda); border-radius:10px; padding:20px; margin-bottom:16px; }
+    .cartao { background:var(--cartao); border:1px solid var(--borda); border-radius:8px; padding:20px; margin-bottom:16px; }
     h1 { font-size:22px; margin:0 0 4px; } p.suave, .suave { color:var(--suave); }
-    .botao { display:inline-block; border:1px solid var(--cor); background:var(--cor); color:#fff; padding:8px 14px; border-radius:8px; text-decoration:none; font-size:14px; cursor:pointer; font-family:inherit; }
-    .botao.sec { background:#fff; color:var(--cor); }
+    .botao { display:inline-block; border:1px solid var(--cor); background:var(--cor); color:#fff; padding:8px 14px; border-radius:6px; text-decoration:none; font-size:14px; cursor:pointer; font-family:inherit; }
+    .botao.sec { background:var(--cartao); color:var(--cor); }
     .botao.peq { padding:5px 10px; font-size:13px; }
     .botao.perigo { background:var(--vermelho); border-color:var(--vermelho); color:#fff; }
-    .botao.perigo-sec { background:#fff; border-color:var(--vermelho); color:var(--vermelho); }
+    .botao.perigo-sec { background:var(--cartao); border-color:var(--vermelho); color:var(--vermelho); }
     .alerta-perigo { border-color:var(--vermelho); border-width:2px; }
     table { width:100%; border-collapse:collapse; font-size:14px; }
     th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--borda); vertical-align:middle; }
     th { color:var(--suave); font-weight:600; font-size:13px; }
-    .selo { padding:3px 8px; border-radius:20px; font-size:12px; font-weight:600; white-space:nowrap; }
+    .selo { padding:3px 8px; border-radius:4px; font-size:12px; font-weight:600; white-space:nowrap; }
     .verde { background:#e3f3e9; color:var(--verde); } .amarelo { background:#fdf0d5; color:var(--amarelo); } .vermelho { background:#fbe4e2; color:var(--vermelho); }
     label { display:block; font-weight:600; margin:14px 0 4px; font-size:14px; }
     input { width:100%; max-width:420px; padding:9px 10px; border:1px solid var(--borda); border-radius:8px; font-size:15px; font-family:inherit; }
@@ -295,10 +299,24 @@ function erro(array $erros, string $campo): string
     .acoes { display:flex; gap:6px; flex-wrap:wrap; } form.inline { display:inline; }
     .login { max-width:380px; margin:80px auto; }
     .tabela-rolagem { overflow-x:auto; }
+    input { background:var(--cartao); color:var(--texto); }
+    .botao-tema { display:inline-flex; align-items:center; gap:6px; }
+    .login-topo { position:fixed; top:16px; right:16px; }
+    .login-topo .botao.sec { border-color:var(--borda); color:var(--texto); }
+    /* Tema escuro */
+    html[data-tema="escuro"] { color-scheme:dark; --fundo:#14171c; --cartao:#1b1f25; --texto:#e0e3e8; --suave:#9aa5b4; --borda:#2a323d; --cor:#3b82f6; --verde:#62b886; --amarelo:#e0ac4c; --vermelho:#e5806a; }
+    html[data-tema="escuro"] header { background:#0f1318; border-bottom-color:#1f252d; }
+    html[data-tema="escuro"] .botao.sec { color:#93c5fd; border-color:#2a3a55; }
+    html[data-tema="escuro"] .verde, html[data-tema="escuro"] .aviso.ok { background:#1f3a2a; color:#8fd3aa; }
+    html[data-tema="escuro"] .amarelo { background:#3d3118; color:#ecc47a; }
+    html[data-tema="escuro"] .vermelho, html[data-tema="escuro"] .aviso.erro { background:#432520; color:#f0a593; }
+    html[data-tema="escuro"] .botao.perigo-sec { border-color:#6a3a2f; }
+    html[data-tema="escuro"] input::placeholder { color:#6f7e93; }
 </style>
 </head>
 <body>
 <?php if ($tela === 'login'): ?>
+    <div class="login-topo"><button type="button" class="botao sec peq botao-tema" data-trocar-tema><span data-tema-texto>Tema escuro</span></button></div>
     <div class="cartao login">
         <h1>Painel do dono</h1>
         <p class="suave">Só você entra aqui. É onde você cria os usuários do Balcon.</p>
@@ -315,6 +333,7 @@ function erro(array $erros, string $campo): string
 <header>
     <strong>Balcon · Painel do dono</strong>
     <div class="acoes">
+        <button type="button" class="botao sec peq botao-tema" data-trocar-tema><span data-tema-texto>Tema escuro</span></button>
         <a class="botao sec peq" href="index.php">Usuários</a>
         <a class="botao sec peq" href="index.php?acao=minha_senha">Minha senha</a>
         <form class="inline" method="post" action="index.php?acao=sair"><input type="hidden" name="token" value="<?= h(token()) ?>"><button class="botao sec peq" type="submit">Sair</button></form>
@@ -481,5 +500,23 @@ function erro(array $erros, string $campo): string
     <?php endif; ?>
 </main>
 <?php endif; ?>
+<script>
+    (function () {
+        var raiz = document.documentElement;
+        function atualizar() {
+            var escuro = raiz.getAttribute('data-tema') === 'escuro';
+            document.querySelectorAll('[data-tema-texto]').forEach(function (t) { t.textContent = escuro ? 'Tema claro' : 'Tema escuro'; });
+        }
+        document.querySelectorAll('[data-trocar-tema]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var escuro = raiz.getAttribute('data-tema') !== 'escuro';
+                if (escuro) { raiz.setAttribute('data-tema', 'escuro'); } else { raiz.removeAttribute('data-tema'); }
+                try { localStorage.setItem('balcon-tema', escuro ? 'escuro' : 'claro'); } catch (e) { }
+                atualizar();
+            });
+        });
+        atualizar();
+    })();
+</script>
 </body>
 </html>

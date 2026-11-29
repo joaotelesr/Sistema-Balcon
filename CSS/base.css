@@ -1,17 +1,17 @@
 /* base.css - Variáveis, reset e tipografia */
 :root {
-    --cor-fundo: #faf7f3;
+    --cor-fundo: #f3f4f6;
     --cor-superficie: #ffffff;
-    --cor-borda: #e7e1d9;
-    --cor-texto: #2f2a26;
-    --cor-suave: #8a8178;
-    --cor-primaria: #b08968;
-    --cor-primaria-escura: #8f6d50;
+    --cor-borda: #dcdfe4;
+    --cor-texto: #232932;
+    --cor-suave: #6f7e93;
+    --cor-primaria: #2563eb;
+    --cor-primaria-escura: #1d4ed8;
     --cor-sucesso: #2f7d4f;
     --cor-aviso: #b7791f;
     --cor-erro: #b4432f;
-    --raio: 12px;
-    --sombra: 0 1px 3px rgba(47, 42, 38, .06);
+    --raio: 8px;
+    --sombra: 0 1px 3px rgba(15, 23, 42, .06);
     --fonte: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }

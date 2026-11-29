@@ -7,8 +7,8 @@
 .sidebar-logo-sub { font-size: .78rem; color: var(--cor-suave); }
 .sidebar-menu { padding: 8px 12px; display: flex; flex-direction: column; gap: 2px; flex: 1; overflow-y: auto; }
 .sidebar-link { display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 10px; color: var(--cor-texto); text-decoration: none; font-size: .94rem; }
-.sidebar-link:hover { background: #f5efe8; }
-.sidebar-link.ativo { background: #f1e6da; color: var(--cor-primaria-escura); font-weight: 600; }
+.sidebar-link:hover { background: #eceef1; }
+.sidebar-link.ativo { background: #e8effd; color: var(--cor-primaria-escura); font-weight: 600; }
 .sidebar-rodape { padding: 16px 22px; border-top: 1px solid var(--cor-borda); }
 .selo-demo { font-size: .75rem; color: var(--cor-suave); }
 

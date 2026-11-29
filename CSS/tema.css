@@ -15,18 +15,18 @@ html[data-tema="escuro"] .botao-tema .icone-sol { display: inline; }
 /* ---------- Cores do tema escuro ---------- */
 html[data-tema="escuro"] {
     color-scheme: dark;                 /* calendário, barras de rolagem e campos nativos escuros */
-    --cor-fundo: #171412;
-    --cor-superficie: #211d1a;
-    --cor-superficie-2: #2a2521;        /* painéis internos (pagamento, opções, cliente escolhida) */
-    --cor-borda: #3a332d;
-    --cor-linha: #2e2924;               /* linhas entre itens de tabelas e listas */
-    --cor-hover: #2b2622;
-    --cor-destaque: #3b3027;            /* item ativo do menu, ícones dos indicadores */
-    --cor-texto: #ece5dc;
-    --cor-suave: #a89d91;
-    --cor-rotulo: #cdc3b8;
-    --cor-primaria: #b08968;
-    --cor-primaria-escura: #d6b08d;     /* no escuro vira um tom mais claro (links, logo) */
+    --cor-fundo: #111418;
+    --cor-superficie: #181d23;
+    --cor-superficie-2: #1f242c;        /* painéis internos (pagamento, opções, cliente escolhida) */
+    --cor-borda: #2a323d;
+    --cor-linha: #222830;               /* linhas entre itens de tabelas e listas */
+    --cor-hover: #20252d;
+    --cor-destaque: #1c2a45;            /* item ativo do menu, ícones dos indicadores */
+    --cor-texto: #e0e3e8;
+    --cor-suave: #9aa5b4;
+    --cor-rotulo: #bac1cb;
+    --cor-primaria: #2563eb;
+    --cor-primaria-escura: #93c5fd;     /* no escuro vira um tom mais claro (links, logo) */
     --cor-sucesso: #62b886;
     --cor-aviso: #e0ac4c;
     --cor-erro: #e5806a;
@@ -41,7 +41,7 @@ html[data-tema="escuro"] .sidebar { box-shadow: none; }
 
 /* Botões */
 html[data-tema="escuro"] .botao-primario { color: #fff; }
-html[data-tema="escuro"] .botao-primario:hover { background: #967256; }
+html[data-tema="escuro"] .botao-primario:hover { background: #1d4ed8; }
 html[data-tema="escuro"] .botao-secundario { background: var(--cor-superficie-2); color: var(--cor-texto); border-color: var(--cor-borda); }
 html[data-tema="escuro"] .botao-secundario:hover { border-color: var(--cor-primaria); }
 html[data-tema="escuro"] .botao-perigo { background: var(--cor-superficie-2); color: var(--cor-erro); border-color: #5a3229; }
@@ -54,7 +54,7 @@ html[data-tema="escuro"] .alerta-erro { background: #3a2420; color: #f2b6a8; bor
 html[data-tema="escuro"] .alerta-aviso { background: #3a2f18; color: #f0d29a; border-color: #5c4920; }
 
 /* Badges */
-html[data-tema="escuro"] .badge { background: #36302a; color: #cfc5ba; }
+html[data-tema="escuro"] .badge { background: #272f39; color: #bcc3cd; }
 html[data-tema="escuro"] .badge-sucesso { background: #1f3a2a; color: #8fd3aa; }
 html[data-tema="escuro"] .badge-aviso { background: #3d3118; color: #ecc47a; }
 html[data-tema="escuro"] .badge-erro { background: #432520; color: #f0a593; }
@@ -75,12 +75,12 @@ html[data-tema="escuro"] .campo input, html[data-tema="escuro"] .campo select,
 html[data-tema="escuro"] .linha-pagamento input, html[data-tema="escuro"] .linha-pagamento select,
 html[data-tema="escuro"] .form-baixa input[type="date"], html[data-tema="escuro"] .form-baixa select,
 html[data-tema="escuro"] .form-vincular select,
-html[data-tema="escuro"] .form-importar input[type="file"] { background: #1b1815; color: var(--cor-texto); border-color: var(--cor-borda); }
+html[data-tema="escuro"] .form-importar input[type="file"] { background: #14171c; color: var(--cor-texto); border-color: var(--cor-borda); }
 html[data-tema="escuro"] input[type="radio"],
 html[data-tema="escuro"] input[type="checkbox"] { background: none; }
-html[data-tema="escuro"] input::placeholder, html[data-tema="escuro"] textarea::placeholder { color: #7d7369; }
+html[data-tema="escuro"] input::placeholder, html[data-tema="escuro"] textarea::placeholder { color: #5e7088; }
 html[data-tema="escuro"] .campo input:focus, html[data-tema="escuro"] .campo select:focus,
-html[data-tema="escuro"] .linha-pagamento input:focus, html[data-tema="escuro"] .linha-pagamento select:focus { outline-color: #6b523d; }
+html[data-tema="escuro"] .linha-pagamento input:focus, html[data-tema="escuro"] .linha-pagamento select:focus { outline-color: #1e40af; }
 html[data-tema="escuro"] .cadastro-rapido-ok { color: var(--cor-sucesso); }
 
 /* Painel e indicadores */
@@ -94,11 +94,11 @@ html[data-tema="escuro"] .lista-recentes li { border-bottom-color: var(--cor-lin
 html[data-tema="escuro"] .lista-recentes .parcela-atrasada strong { color: #f0a593; }
 
 /* Gráficos (painel e relatórios) */
-html[data-tema="escuro"] .barra { background: #c49a76; }
-html[data-tema="escuro"] .barra-valor { color: #cfc5ba; }
+html[data-tema="escuro"] .barra { background: #60a5fa; }
+html[data-tema="escuro"] .barra-valor { color: #bcc3cd; }
 html[data-tema="escuro"] .barra-rotulo { color: var(--cor-suave); }
-html[data-tema="escuro"] .barra-progresso { background: #36302a; }
-html[data-tema="escuro"] .barra-progresso span { background: #c49a76; }
+html[data-tema="escuro"] .barra-progresso { background: #272f39; }
+html[data-tema="escuro"] .barra-progresso span { background: #60a5fa; }
 html[data-tema="escuro"] .linha-selecionada { background: var(--cor-destaque); }
 
 /* Nova venda: busca, pagamentos e resumo */
@@ -119,7 +119,7 @@ html[data-tema="escuro"] .tabela-parcelas tr.parcela-atrasada td { background: #
 html[data-tema="escuro"] .tabela-parcelas tr.parcela-atrasada td:first-child { box-shadow: inset 3px 0 0 #d2654b; }
 html[data-tema="escuro"] .tabela-parcelas tr.parcela-hoje td { background: #33291a; }
 html[data-tema="escuro"] .crediario-opcoes label { color: var(--cor-rotulo); }
-html[data-tema="escuro"] .crediario-previa { background: #1b1815; color: var(--cor-rotulo); border-color: var(--cor-borda); }
+html[data-tema="escuro"] .crediario-previa { background: #14171c; color: var(--cor-rotulo); border-color: var(--cor-borda); }
 
 /* Devolução e troca */
 html[data-tema="escuro"] .cliente-escolhida,
@@ -134,3 +134,57 @@ html[data-tema="escuro"] .tabela-conciliacao .linha-sugestao { background: #1c24
 html[data-tema="escuro"] .paginacao { border-top-color: var(--cor-borda); }
 html[data-tema="escuro"] .paginacao-link { background: var(--cor-superficie-2); }
 html[data-tema="escuro"] .paginacao-atual { background: var(--cor-primaria); color: #fff; }
+
+/* ==========================================================================
+   Visual Balcon: aparência de sistema (cores neutras, menu lateral grafite).
+   Vale no tema claro e no escuro. Só muda a aparência, nada de funcionamento.
+   ========================================================================== */
+:root { --cor-menu: #1f2937; --cor-menu-borda: #2b3544; --cor-menu-texto: #cbd5e1; --cor-menu-suave: #8b97a8; }
+html[data-tema="escuro"] { --cor-menu: #0f1318; --cor-menu-borda: #1f252d; --cor-fundo: #14171c; --cor-superficie: #1b1f25; }
+
+/* Menu lateral escuro */
+.sidebar, html[data-tema="escuro"] .sidebar { background: var(--cor-menu); border-right: 1px solid var(--cor-menu-borda); }
+.sidebar-logo { padding: 20px 20px 18px; border-bottom: 1px solid var(--cor-menu-borda); margin-bottom: 8px; }
+.sidebar-logo-nome { color: #fff; font-size: 1.25rem; letter-spacing: .01em; }
+.sidebar-logo-sub { color: var(--cor-menu-suave); text-transform: uppercase; letter-spacing: .08em; font-size: .68rem; margin-top: 2px; }
+.sidebar-menu { padding: 6px 10px; gap: 1px; }
+.sidebar-link, html[data-tema="escuro"] .sidebar-link { color: var(--cor-menu-texto); border-radius: 6px; padding: 9px 12px; font-size: .9rem; border-left: 3px solid transparent; }
+.sidebar-link:hover, html[data-tema="escuro"] .sidebar-link:hover { background: rgba(255, 255, 255, .06); color: #fff; }
+.sidebar-link.ativo, html[data-tema="escuro"] .sidebar-link.ativo { background: rgba(59, 130, 246, .16); color: #fff; border-left-color: #3b82f6; font-weight: 600; }
+.sidebar-link .icone { opacity: .85; }
+.sidebar-rodape { border-top-color: var(--cor-menu-borda); }
+.sidebar .selo-demo { color: var(--cor-menu-suave); }
+.sidebar .botao-link, .sidebar a { color: var(--cor-menu-texto); }
+
+/* Topo mais baixo e reto */
+.topo { padding: 12px 28px; min-height: 60px; box-shadow: 0 1px 0 rgba(15, 23, 42, .02); }
+.topo-titulo { font-size: 1.1rem; font-weight: 600; }
+.botao-sair, .botao-tema { border-radius: 6px; }
+
+/* Cantos menores, aparência mais "de sistema" */
+.botao { border-radius: 6px; font-weight: 500; }
+.botao-pequeno { border-radius: 5px; }
+.alerta { border-radius: 6px; }
+.badge { border-radius: 4px; font-weight: 600; letter-spacing: .01em; }
+.campo input, .campo select, .linha-pagamento input, .linha-pagamento select, .campo-qtd { border-radius: 6px; }
+.paginacao-link { border-radius: 5px; }
+.indicador-icone { border-radius: 8px; background: #e8effd; color: #1d4ed8; }
+.cartao, .indicador { box-shadow: 0 1px 2px rgba(15, 23, 42, .05); }
+
+/* Tabelas com cabeçalho cinza */
+.tabela th { background: #f8f9fb; font-weight: 600; letter-spacing: .05em; color: #5b6676; }
+.tabela thead th:first-child { border-top-left-radius: 6px; }
+.tabela thead th:last-child { border-top-right-radius: 6px; }
+html[data-tema="escuro"] .tabela th { background: #20252d; color: #9aa5b4; }
+html[data-tema="escuro"] .indicador-icone { background: #1c2a45; color: #93c5fd; }
+
+/* Foco azul nos campos */
+.campo input:focus, .campo select:focus, .linha-pagamento input:focus, .linha-pagamento select:focus { outline: 3px solid rgba(37, 99, 235, .18); border-color: #2563eb; }
+html[data-tema="escuro"] .campo input:focus, html[data-tema="escuro"] .campo select:focus,
+html[data-tema="escuro"] .linha-pagamento input:focus, html[data-tema="escuro"] .linha-pagamento select:focus { outline: 3px solid rgba(96, 165, 250, .25); border-color: #3b82f6; }
+
+/* Tela de login */
+.pagina-login { background: linear-gradient(180deg, var(--cor-menu) 0, var(--cor-menu) 38%, var(--cor-fundo) 38%); }
+.login-nome { color: #fff; }
+.login-sub { color: var(--cor-menu-suave); }
+.login-form { box-shadow: 0 10px 30px rgba(15, 23, 42, .12); }
